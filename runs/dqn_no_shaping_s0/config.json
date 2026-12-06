@@ -1,0 +1,26 @@
+{
+  "algo": "dqn",
+  "variant": "no_shaping",
+  "seed": 0,
+  "timesteps": 100000,
+  "tag": "",
+  "hyperparams": {
+    "policy": "MlpPolicy",
+    "learning_rate": 0.004,
+    "buffer_size": 50000,
+    "learning_starts": 1000,
+    "batch_size": 128,
+    "gamma": 0.99,
+    "target_update_interval": 600,
+    "train_freq": 16,
+    "gradient_steps": 8,
+    "exploration_fraction": 0.2,
+    "exploration_final_eps": 0.07,
+    "policy_kwargs": {
+      "net_arch": [
+        256,
+        256
+      ]
+    }
+  }
+}

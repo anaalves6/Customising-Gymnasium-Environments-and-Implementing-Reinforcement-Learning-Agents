@@ -1,0 +1,23 @@
+algo,config,final_success,final_return,auc_success,seeds,porque
+dqn,base,1.0,198.689,0.908,2,configuração de partida
+dqn,explo0.5,1.0,193.385,0.873,2,explorar mais tempo (recompensa difícil de encontrar)
+dqn,gamma0.999,1.0,200.588,0.917,2,horizonte mais longo
+dqn,lr1e-3,1.0,199.118,0.908,2,learning rate mais baixo (4e-3 é agressivo)
+dqn,net64,1.0,203.997,0.906,2,rede mais pequena: chega?
+dqn,target2000,1.0,189.736,0.721,2,rede-alvo mais estável
+ppo,base,0.1,-56.297,0.102,2,configuração de partida
+ppo,ent0.01,0.05,-135.645,0.115,2,bónus de entropia: mais exploração
+ppo,lr1e-3,0.05,-36.875,0.01,2,passos maiores: aprende mais depressa ou instabiliza?
+ppo,lr1e-4,0.05,-94.958,0.125,2,"passos mais pequenos: mais estável, mais lento?"
+ppo,nosde,0.55,-47.513,0.238,2,"exploração gaussiana normal (fase 0: ajudou no custom, falhou no original)"
+ppo,nsteps1024,0.5,-4.539,0.429,2,"rollouts mais curtos: mais atualizações, menos dados cada"
+ppo,r2-n1024-b64,0.45,-60.409,0.294,2,"ronda 2: mini-batches mais pequenos, mais atualizações"
+ppo,r2-n1024-nosde,0.05,-131.854,0.158,2,ronda 2: combinar as duas melhores alterações
+ppo,r2-n512,0.3,-113.394,0.229,2,ronda 2: rollouts ainda mais curtos (a tendência da ronda 1)
+ppo,r2-n512-nosde,0.3,-66.552,0.244,2,ronda 2: rollouts curtos + exploração gaussiana
+sac,base,1.0,198.018,0.915,2,configuração de partida
+sac,batch128,1.0,197.044,0.94,2,"batches mais pequenos: mais ruído, mais rápido"
+sac,entauto,1.0,198.044,0.92,2,entropia ajustada automaticamente em vez de fixa
+sac,gamma0.95,0.95,148.697,0.905,2,horizonte curto: o objetivo fica 'longe' no tempo
+sac,lr1e-3,1.0,200.72,1.0,2,aprender mais depressa
+sac,nosde,1.0,202.625,0.975,2,exploração gaussiana normal em vez de gSDE

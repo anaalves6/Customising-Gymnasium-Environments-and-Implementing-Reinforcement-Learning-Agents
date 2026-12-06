@@ -1,0 +1,69 @@
+Mann-Whitney U (bilateral). Cada amostra = 1 seed (avaliação final).
+
+== success_rate ==
+DQN  original     0.20 vs custom     0.96  p=0.0377
+PPO  original     1.00 vs custom     0.40  p=0.0075
+SAC  original     1.00 vs custom     1.00  p=nan
+custom: DQN 0.96 vs PPO 0.40  p=0.0097
+custom: DQN 0.96 vs SAC 1.00  p=0.4237
+custom: PPO 0.40 vs SAC 1.00  p=0.0075
+ablação DQN  custom     0.96 vs no_wind        1.00  p=0.4237
+ablação DQN  custom     0.96 vs no_fuel        0.11  p=0.0088
+ablação DQN  custom     0.96 vs no_shaping     0.20  p=0.0377
+ablação PPO  custom     0.40 vs no_wind        0.48  p=0.8340
+ablação PPO  custom     0.40 vs no_fuel        0.85  p=0.0317
+ablação PPO  custom     0.40 vs no_shaping     0.30  p=0.6752
+ablação SAC  custom     1.00 vs no_wind        1.00  p=nan
+ablação SAC  custom     1.00 vs no_fuel        1.00  p=nan
+ablação SAC  custom     1.00 vs no_shaping     1.00  p=nan
+
+== mean_length ==
+DQN  original   812.48 vs custom   170.01  p=0.1314
+PPO  original   221.74 vs custom   669.41  p=0.0079
+SAC  original    74.64 vs custom    69.85  p=0.4206
+custom: DQN 170.01 vs PPO 669.41  p=0.0079
+custom: DQN 170.01 vs SAC 69.85  p=0.0079
+custom: PPO 669.41 vs SAC 69.85  p=0.0079
+ablação DQN  custom   170.01 vs no_wind       68.87  p=0.0119
+ablação DQN  custom   170.01 vs no_fuel      941.36  p=0.0112
+ablação DQN  custom   170.01 vs no_shaping   827.01  p=0.0524
+ablação PPO  custom   669.41 vs no_wind      631.67  p=1.0000
+ablação PPO  custom   669.41 vs no_fuel      356.08  p=0.0556
+ablação PPO  custom   669.41 vs no_shaping   778.49  p=0.4020
+ablação SAC  custom    69.85 vs no_wind       69.75  p=1.0000
+ablação SAC  custom    69.85 vs no_fuel       69.93  p=0.7533
+ablação SAC  custom    69.85 vs no_shaping    71.68  p=0.2948
+
+== best_success_rate ==
+DQN  original     0.20 vs custom     1.00  p=0.0200
+PPO  original     1.00 vs custom     0.42  p=0.0073
+SAC  original     1.00 vs custom     1.00  p=nan
+custom: DQN 1.00 vs PPO 0.42  p=0.0073
+custom: DQN 1.00 vs SAC 1.00  p=nan
+custom: PPO 0.42 vs SAC 1.00  p=0.0073
+ablação DQN  custom     1.00 vs no_wind        1.00  p=nan
+ablação DQN  custom     1.00 vs no_fuel        1.00  p=nan
+ablação DQN  custom     1.00 vs no_shaping     0.20  p=0.0200
+ablação PPO  custom     0.42 vs no_wind        0.52  p=0.6664
+ablação PPO  custom     0.42 vs no_fuel        0.84  p=0.1425
+ablação PPO  custom     0.42 vs no_shaping     0.29  p=0.7457
+ablação SAC  custom     1.00 vs no_wind        1.00  p=nan
+ablação SAC  custom     1.00 vs no_fuel        1.00  p=nan
+ablação SAC  custom     1.00 vs no_shaping     1.00  p=nan
+
+== best_mean_length ==
+DQN  original   812.47 vs custom    82.87  p=0.1314
+PPO  original   400.84 vs custom   651.04  p=0.2948
+SAC  original   109.20 vs custom    73.78  p=0.5476
+custom: DQN 82.87 vs PPO 651.04  p=0.0119
+custom: DQN 82.87 vs SAC 73.78  p=0.1508
+custom: PPO 651.04 vs SAC 73.78  p=0.0119
+ablação DQN  custom    82.87 vs no_wind       73.97  p=0.2222
+ablação DQN  custom    82.87 vs no_fuel       73.94  p=0.2222
+ablação DQN  custom    82.87 vs no_shaping   813.17  p=0.1314
+ablação PPO  custom   651.04 vs no_wind      610.47  p=0.8294
+ablação PPO  custom   651.04 vs no_fuel      439.84  p=0.2948
+ablação PPO  custom   651.04 vs no_shaping   805.63  p=0.6664
+ablação SAC  custom    73.78 vs no_wind       71.03  p=0.6905
+ablação SAC  custom    73.78 vs no_fuel       70.26  p=0.6905
+ablação SAC  custom    73.78 vs no_shaping    71.68  p=0.9166

@@ -1,0 +1,26 @@
+{
+  "algo": "ppo",
+  "variant": "custom",
+  "seed": 1,
+  "timesteps": 60000,
+  "tag": "tune-base",
+  "hyperparams": {
+    "policy": "MlpPolicy",
+    "learning_rate": 0.0003,
+    "n_steps": 4096,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.98,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "use_sde": true,
+    "policy_kwargs": {
+      "log_std_init": -2.0,
+      "net_arch": [
+        64,
+        64
+      ]
+    }
+  }
+}
